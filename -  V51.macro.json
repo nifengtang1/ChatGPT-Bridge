@@ -1,0 +1,3490 @@
+{
+  "globalVariables": [
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_confirmed",
+      "m_stringValue": "",
+      "m_type": 0,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_day",
+      "m_stringValue": "0",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [
+          {
+            "key": "0",
+            "variable": {
+              "textValue": "0",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "1",
+            "variable": {
+              "textValue": "1",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "2",
+            "variable": {
+              "textValue": "2",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "3",
+            "variable": {
+              "textValue": "3",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "4",
+            "variable": {
+              "textValue": "4",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "5",
+            "variable": {
+              "textValue": "5",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "6",
+            "variable": {
+              "textValue": "7",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "7",
+            "variable": {
+              "textValue": "10",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "8",
+            "variable": {
+              "textValue": "14",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "9",
+            "variable": {
+              "textValue": "21",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "10",
+            "variable": {
+              "textValue": "30",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          }
+        ],
+        "isArray": true,
+        "variableType": 5,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_day_options",
+      "m_stringValue": "",
+      "m_type": 5,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_epoch_text",
+      "m_stringValue": "1795572607",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_hour",
+      "m_stringValue": "0",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [
+          {
+            "key": "0",
+            "variable": {
+              "textValue": "0",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "1",
+            "variable": {
+              "textValue": "1",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "2",
+            "variable": {
+              "textValue": "2",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "3",
+            "variable": {
+              "textValue": "3",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "4",
+            "variable": {
+              "textValue": "4",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "5",
+            "variable": {
+              "textValue": "5",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "6",
+            "variable": {
+              "textValue": "6",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "7",
+            "variable": {
+              "textValue": "8",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "8",
+            "variable": {
+              "textValue": "10",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "9",
+            "variable": {
+              "textValue": "12",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "10",
+            "variable": {
+              "textValue": "18",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          }
+        ],
+        "isArray": true,
+        "variableType": 5,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_hour_options",
+      "m_stringValue": "",
+      "m_type": 5,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_minute",
+      "m_stringValue": "0",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [
+          {
+            "key": "0",
+            "variable": {
+              "textValue": "0",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "1",
+            "variable": {
+              "textValue": "5",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "2",
+            "variable": {
+              "textValue": "10",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "3",
+            "variable": {
+              "textValue": "15",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "4",
+            "variable": {
+              "textValue": "20",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "5",
+            "variable": {
+              "textValue": "25",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "6",
+            "variable": {
+              "textValue": "30",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "7",
+            "variable": {
+              "textValue": "40",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "8",
+            "variable": {
+              "textValue": "50",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          }
+        ],
+        "isArray": true,
+        "variableType": 5,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_minute_options",
+      "m_stringValue": "",
+      "m_type": 5,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_month",
+      "m_stringValue": "0",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [
+          {
+            "key": "0",
+            "variable": {
+              "textValue": "0",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "1",
+            "variable": {
+              "textValue": "1",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "2",
+            "variable": {
+              "textValue": "2",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "3",
+            "variable": {
+              "textValue": "3",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "4",
+            "variable": {
+              "textValue": "4",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "5",
+            "variable": {
+              "textValue": "5",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "6",
+            "variable": {
+              "textValue": "6",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "7",
+            "variable": {
+              "textValue": "7",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "8",
+            "variable": {
+              "textValue": "8",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "9",
+            "variable": {
+              "textValue": "9",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "10",
+            "variable": {
+              "textValue": "10",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          },
+          {
+            "key": "11",
+            "variable": {
+              "textValue": "12",
+              "type": "StringValue"
+            },
+            "variableType": 11,
+            "type": "DictionaryEntry"
+          }
+        ],
+        "isArray": true,
+        "variableType": 5,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_month_options",
+      "m_stringValue": "",
+      "m_type": 5,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_saved_epoch",
+      "m_stringValue": "",
+      "m_type": 1,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_delay_target_epoch",
+      "m_stringValue": "",
+      "m_type": 1,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_notif_body",
+      "m_stringValue": "14:45",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_notif_title",
+      "m_stringValue": "找保洁拉那个床垫子",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_reminder_body",
+      "m_stringValue": "14:45",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_reminder_title",
+      "m_stringValue": "找保洁拉那个床垫子",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    },
+    {
+      "dictionary": {
+        "entries": [],
+        "isArray": false,
+        "variableType": 4,
+        "type": "Dictionary"
+      },
+      "isActionBlockWorkingVar": false,
+      "isLocalVar": false,
+      "isSecure": false,
+      "m_booleanValue": false,
+      "m_decimalValue": 0,
+      "m_intValue": 0,
+      "m_name": "v5_scene_mode",
+      "m_stringValue": "initial",
+      "m_type": 2,
+      "supportsInput": true,
+      "supportsOutput": true
+    }
+  ],
+  "macro": {
+    "aiGenerated": 2,
+    "breakpoints": [],
+    "disabledTimestamp": 0,
+    "exportedActionBlocks": [],
+    "exportedSharedScenes": [],
+    "forceEvenIfNotEnabledTimestamp": 0,
+    "isActionBlock": false,
+    "isExtra": false,
+    "isFavourite": false,
+    "lastEditedTimestamp": 1795568856270,
+    "localVariableSeparators": [],
+    "localVariables": [],
+    "localVarsAlphabetical": true,
+    "loggingLevel": 0,
+    "m_GUID": -5280787753549441000,
+    "m_actionList": [
+      {
+        "childrenCollapsed": false,
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000101,
+        "m_classType": "IfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "m_not": false,
+            "m_siGuidThatInvoked": 112233445566771,
+            "m_triggerName": "Notification Trigger",
+            "disableLogging": false,
+            "m_SIGUID": -5391722563920335000,
+            "m_classType": "TriggerThatInvokedConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "{not_title}",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_notif_title",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000102,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "{notification}",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_notif_body",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000103,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "{v=v5_notif_title}",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_reminder_title",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000104,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "{v=v5_notif_body}",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_reminder_body",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000105,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "initial",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_scene_mode",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000106,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_month",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000107,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_day",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000108,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_hour",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000109,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_minute",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000110,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_confirmed",
+          "m_stringValue": "",
+          "m_type": 0,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000111,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "sceneDescription": {
+          "itemList": {
+            "items": [
+              {
+                "type": "SceneText",
+                "sceneTextConfig": {
+                  "autoSizeText": false,
+                  "closeSceneOnPress": false,
+                  "enableAutoRefresh": false,
+                  "enableSelection": false,
+                  "htmlFormatting": true,
+                  "isBold": true,
+                  "isItalic": false,
+                  "maxLines": "3",
+                  "maxLinesEnabled": false,
+                  "padding": "8",
+                  "text": "<font color=\"#FFD400\"><b>{v=v5_reminder_title}</b></font>",
+                  "textAlignment": "Center",
+                  "textColor": -1,
+                  "textSize": "24"
+                },
+                "guid": -5930694158696154000,
+                "iconRes": 2131232822,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneText",
+                "sceneTextConfig": {
+                  "autoSizeText": false,
+                  "closeSceneOnPress": false,
+                  "enableAutoRefresh": false,
+                  "enableSelection": false,
+                  "htmlFormatting": false,
+                  "isBold": false,
+                  "isItalic": false,
+                  "maxLines": "3",
+                  "maxLinesEnabled": false,
+                  "padding": "8",
+                  "text": "{v=v5_reminder_body}",
+                  "textAlignment": "Center",
+                  "textColor": -1,
+                  "textSize": "18"
+                },
+                "guid": -8150389433193289000,
+                "iconRes": 2131232822,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneSpacer",
+                "sceneSpacerConfig": {
+                  "heightDp": 112,
+                  "widthDp": 1
+                },
+                "guid": -4908152311567638000,
+                "iconRes": 2131231404,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneGridLayout",
+                "children": [
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_month_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_month"
+                      },
+                      "text": "月",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -4839885323440700000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_day_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_day"
+                      },
+                      "text": "天",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -8817279996392050000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_hour_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_hour"
+                      },
+                      "text": "小时",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -5764146311311556000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_minute_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_minute"
+                      },
+                      "text": "分钟",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -7491810201225400000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  }
+                ],
+                "sceneGridLayoutConfig": {
+                  "itemsPerRow": 2,
+                  "rowHeight": 100
+                },
+                "iconResId": 2131232342,
+                "guid": -5160273989610985000,
+                "iconRes": 2131232342,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneSpacer",
+                "sceneSpacerConfig": {
+                  "heightDp": 12,
+                  "widthDp": 1
+                },
+                "guid": -8358777846297350000,
+                "iconRes": 2131231404,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneHorizontalLayout",
+                "children": [
+                  {
+                    "type": "SceneButton",
+                    "sceneButtonConfig": {
+                      "buttonColor": -14575886,
+                      "closeSceneOnPress": true,
+                      "cornerRadius": 8,
+                      "htmlFormatting": false,
+                      "padding": "8",
+                      "text": "确认",
+                      "textAlignment": "Center",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "variableToUpdate": {
+                        "varName": "v5_delay_confirmed"
+                      },
+                      "variableUpdateValue": {
+                        "type": "BooleanValue",
+                        "isToggle": false,
+                        "label": true
+                      }
+                    },
+                    "guid": -8935095303495184000,
+                    "iconRes": 2131231268,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneButton",
+                    "sceneButtonConfig": {
+                      "buttonColor": -7829368,
+                      "closeSceneOnPress": true,
+                      "cornerRadius": 8,
+                      "htmlFormatting": false,
+                      "padding": "8",
+                      "text": "取消",
+                      "textAlignment": "Center",
+                      "textColor": -1,
+                      "textSize": "18",
+                      "variableToUpdate": {
+                        "varName": "v5_delay_confirmed"
+                      },
+                      "variableUpdateValue": {
+                        "type": "BooleanValue",
+                        "isToggle": false,
+                        "label": false
+                      }
+                    },
+                    "guid": -7052324780142235000,
+                    "iconRes": 2131231268,
+                    "lastRefreshValue": 0
+                  }
+                ],
+                "sceneHorizontalLayoutConfig": {
+                  "alignment": "Center"
+                },
+                "iconResId": 2131231610,
+                "guid": -5561040541408144000,
+                "iconRes": 2131231610,
+                "lastRefreshValue": 0
+              }
+            ]
+          },
+          "sceneConfig": {
+            "backgroundColor": 637534208,
+            "backgroundImageDisplayMode": "CENTER_CROP",
+            "blockNextActions": false,
+            "closeOnBackgroundTouch": false,
+            "contentPadding": 8,
+            "dismissOnBackPress": true,
+            "dismissOnHomeTaskSwitch": false,
+            "displayOption": {
+              "type": "FullScreen",
+              "nameRes": 2132022621
+            },
+            "foregroundColor": -1,
+            "name": "延时提醒面板",
+            "roundedCornerAmount": 0,
+            "showOnLockScreen": false,
+            "updateValuesOnSceneClose": false
+          }
+        },
+        "sceneVariableBindings": {},
+        "sharedSceneGuid": 0,
+        "sharedSceneName": "",
+        "disableLogging": false,
+        "m_SIGUID": 821000000000112,
+        "m_classType": "CustomSceneAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontDuckOtherAudio": false,
+        "m_audioStream": 4,
+        "m_pitch": 1,
+        "m_queue": false,
+        "m_readNumbersIndividually": false,
+        "m_skipEmojis": false,
+        "m_specifyAudioStream": true,
+        "m_speed": 1,
+        "m_textToSay": "{v=v5_notif_title} {v=v5_notif_body}",
+        "m_waitToFinish": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000113,
+        "m_classType": "SpeakTextAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000114,
+        "m_classType": "ElseIfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "m_not": false,
+            "m_siGuidThatInvoked": 112233445566772,
+            "m_triggerName": "System Time Trigger",
+            "disableLogging": false,
+            "m_SIGUID": -7612325992620460000,
+            "m_classType": "TriggerThatInvokedConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "due",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_scene_mode",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000115,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_month",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000116,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_day",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000117,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_hour",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000118,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_newStringValue": "0",
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_minute",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000119,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_confirmed",
+          "m_stringValue": "",
+          "m_type": 0,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000120,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "sceneDescription": {
+          "itemList": {
+            "items": [
+              {
+                "type": "SceneText",
+                "sceneTextConfig": {
+                  "autoSizeText": false,
+                  "closeSceneOnPress": false,
+                  "enableAutoRefresh": false,
+                  "enableSelection": false,
+                  "htmlFormatting": false,
+                  "isBold": true,
+                  "isItalic": false,
+                  "maxLines": "3",
+                  "maxLinesEnabled": false,
+                  "padding": "8",
+                  "text": "{v=v5_reminder_title}",
+                  "textAlignment": "Center",
+                  "textColor": -1,
+                  "textSize": "22"
+                },
+                "guid": -6054564709957496000,
+                "iconRes": 2131232822,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneText",
+                "sceneTextConfig": {
+                  "autoSizeText": false,
+                  "closeSceneOnPress": false,
+                  "enableAutoRefresh": false,
+                  "enableSelection": false,
+                  "htmlFormatting": false,
+                  "isBold": false,
+                  "isItalic": false,
+                  "maxLines": "3",
+                  "maxLinesEnabled": false,
+                  "padding": "8",
+                  "text": "{v=v5_reminder_body}",
+                  "textAlignment": "Center",
+                  "textColor": -1,
+                  "textSize": "18"
+                },
+                "guid": -7539747022403702000,
+                "iconRes": 2131232822,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneSpacer",
+                "sceneSpacerConfig": {
+                  "heightDp": 112,
+                  "widthDp": 1
+                },
+                "guid": -8149880886886698000,
+                "iconRes": 2131231404,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneGridLayout",
+                "children": [
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_month_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_month"
+                      },
+                      "text": "月",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -5135966429235500000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_day_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_day"
+                      },
+                      "text": "天",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -5897204664933831000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_hour_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_hour"
+                      },
+                      "text": "小时",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -9202827667822828000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneDropDownSelection",
+                    "sceneDropDownConfig": {
+                      "arrayVariable": {
+                        "varName": "v5_delay_minute_options"
+                      },
+                      "onlySetVariableWhenValueChanged": false,
+                      "padding": "4",
+                      "showHeading": true,
+                      "stringOutputVariable": {
+                        "varName": "v5_delay_minute"
+                      },
+                      "text": "分钟",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "useKeys": false
+                    },
+                    "uniqueId": 0,
+                    "guid": -7811649022790196000,
+                    "iconRes": 2131231576,
+                    "lastRefreshValue": 0
+                  }
+                ],
+                "sceneGridLayoutConfig": {
+                  "itemsPerRow": 2,
+                  "rowHeight": 100
+                },
+                "iconResId": 2131232342,
+                "guid": -4684820587648202000,
+                "iconRes": 2131232342,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneSpacer",
+                "sceneSpacerConfig": {
+                  "heightDp": 12,
+                  "widthDp": 1
+                },
+                "guid": -7111896548650063000,
+                "iconRes": 2131231404,
+                "lastRefreshValue": 0
+              },
+              {
+                "type": "SceneHorizontalLayout",
+                "children": [
+                  {
+                    "type": "SceneButton",
+                    "sceneButtonConfig": {
+                      "buttonColor": -14575886,
+                      "closeSceneOnPress": true,
+                      "cornerRadius": 8,
+                      "htmlFormatting": false,
+                      "padding": "8",
+                      "text": "确认",
+                      "textAlignment": "Center",
+                      "textColor": -1,
+                      "textSize": "20",
+                      "variableToUpdate": {
+                        "varName": "v5_delay_confirmed"
+                      },
+                      "variableUpdateValue": {
+                        "type": "BooleanValue",
+                        "isToggle": false,
+                        "label": true
+                      }
+                    },
+                    "guid": -8149960772196184000,
+                    "iconRes": 2131231268,
+                    "lastRefreshValue": 0
+                  },
+                  {
+                    "type": "SceneButton",
+                    "sceneButtonConfig": {
+                      "buttonColor": -7829368,
+                      "closeSceneOnPress": true,
+                      "cornerRadius": 8,
+                      "htmlFormatting": false,
+                      "padding": "8",
+                      "text": "取消",
+                      "textAlignment": "Center",
+                      "textColor": -1,
+                      "textSize": "18",
+                      "variableToUpdate": {
+                        "varName": "v5_delay_confirmed"
+                      },
+                      "variableUpdateValue": {
+                        "type": "BooleanValue",
+                        "isToggle": false,
+                        "label": false
+                      }
+                    },
+                    "guid": -6039890806673462000,
+                    "iconRes": 2131231268,
+                    "lastRefreshValue": 0
+                  }
+                ],
+                "sceneHorizontalLayoutConfig": {
+                  "alignment": "Center"
+                },
+                "iconResId": 2131231610,
+                "guid": -4950629523370672000,
+                "iconRes": 2131231610,
+                "lastRefreshValue": 0
+              }
+            ]
+          },
+          "sceneConfig": {
+            "backgroundColor": 637534208,
+            "backgroundImageDisplayMode": "CENTER_CROP",
+            "blockNextActions": false,
+            "closeOnBackgroundTouch": false,
+            "contentPadding": 8,
+            "dismissOnBackPress": true,
+            "dismissOnHomeTaskSwitch": false,
+            "displayOption": {
+              "type": "FullScreen",
+              "nameRes": 2132022621
+            },
+            "foregroundColor": -1,
+            "name": "延时提醒面板",
+            "roundedCornerAmount": 0,
+            "showOnLockScreen": false,
+            "updateValuesOnSceneClose": false
+          }
+        },
+        "sceneVariableBindings": {},
+        "sharedSceneGuid": 0,
+        "sharedSceneName": "",
+        "disableLogging": false,
+        "m_SIGUID": 821000000000121,
+        "m_classType": "CustomSceneAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontDuckOtherAudio": false,
+        "m_audioStream": 4,
+        "m_pitch": 1,
+        "m_queue": false,
+        "m_readNumbersIndividually": false,
+        "m_skipEmojis": false,
+        "m_specifyAudioStream": true,
+        "m_speed": 1,
+        "m_textToSay": "{v=v5_reminder_title} {v=v5_reminder_body}",
+        "m_waitToFinish": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000122,
+        "m_classType": "SpeakTextAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000123,
+        "m_classType": "ElseIfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "m_not": false,
+            "m_siGuidThatInvoked": 112233445566773,
+            "m_triggerName": "Boot Trigger",
+            "disableLogging": false,
+            "m_SIGUID": -6347125572939722000,
+            "m_classType": "TriggerThatInvokedConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_target_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000124,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_expression": "{v=v5_delay_saved_epoch}",
+        "m_falseLabel": "假",
+        "m_intExpression": true,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_target_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000125,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000126,
+        "m_classType": "ElseIfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "m_not": false,
+            "m_siGuidThatInvoked": 112233445566774,
+            "m_triggerName": "Custom Scene Trigger: 延时提醒面板 dismissed",
+            "disableLogging": false,
+            "m_SIGUID": -5631273819244941000,
+            "m_classType": "TriggerThatInvokedConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "childrenCollapsed": false,
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000128,
+        "m_classType": "IfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "checkCase": false,
+            "dictionaryType": -1,
+            "enableRegex": false,
+            "m_booleanValue": false,
+            "m_doubleValue": 0,
+            "m_intCompareVariable": false,
+            "m_intGreaterThan": false,
+            "m_intLessThan": false,
+            "m_intNotEqual": false,
+            "m_intValue": 0,
+            "m_stringComparisonType": 0,
+            "m_stringEqual": true,
+            "m_stringValue": "initial",
+            "m_variable": {
+              "dictionary": {
+                "entries": [],
+                "isArray": false,
+                "variableType": 4,
+                "type": "Dictionary"
+              },
+              "isActionBlockWorkingVar": false,
+              "isLocalVar": false,
+              "isSecure": false,
+              "m_booleanValue": false,
+              "m_decimalValue": 0,
+              "m_intValue": 0,
+              "m_name": "v5_scene_mode",
+              "m_stringValue": "",
+              "m_type": 2,
+              "supportsInput": true,
+              "supportsOutput": true
+            },
+            "disableLogging": false,
+            "m_SIGUID": 821000000000127,
+            "m_classType": "MacroDroidVariableConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "childrenCollapsed": false,
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000130,
+        "m_classType": "IfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "checkCase": false,
+            "dictionaryType": -1,
+            "enableRegex": false,
+            "m_booleanValue": true,
+            "m_doubleValue": 0,
+            "m_intCompareVariable": false,
+            "m_intGreaterThan": false,
+            "m_intLessThan": false,
+            "m_intNotEqual": false,
+            "m_intValue": 0,
+            "m_stringComparisonType": 0,
+            "m_stringEqual": true,
+            "m_stringValue": "",
+            "m_variable": {
+              "dictionary": {
+                "entries": [],
+                "isArray": false,
+                "variableType": 4,
+                "type": "Dictionary"
+              },
+              "isActionBlockWorkingVar": false,
+              "isLocalVar": false,
+              "isSecure": false,
+              "m_booleanValue": false,
+              "m_decimalValue": 0,
+              "m_intValue": 0,
+              "m_name": "v5_delay_confirmed",
+              "m_stringValue": "",
+              "m_type": 0,
+              "supportsInput": true,
+              "supportsOutput": true
+            },
+            "disableLogging": false,
+            "m_SIGUID": 821000000000129,
+            "m_classType": "MacroDroidVariableConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "blockNextAction": true,
+        "m_nonRoot": true,
+        "m_script": "#!/system/bin/sh\nM=\"{v=v5_delay_month}\"; D=\"{v=v5_delay_day}\"; H=\"{v=v5_delay_hour}\"; N=\"{v=v5_delay_minute}\"\nif [ \"$M\" -eq 0 ] && [ \"$D\" -eq 0 ] && [ \"$H\" -eq 0 ] && [ \"$N\" -eq 0 ]; then echo 0; exit 0; fi\nset -- $(date '+%Y %m %d %H %M %S')\nY=$1; MO=$2; DAY=$3; HH=$4; MI=$5; SS=$6\nTOTAL=$((Y*12 + MO - 1 + M)); TY=$((TOTAL/12)); TM=$((TOTAL%12 + 1))\ncase \"$TM\" in 1|3|5|7|8|10|12) LAST=31;; 4|6|9|11) LAST=30;; 2) LAST=28; if [ $((TY%400)) -eq 0 ] || { [ $((TY%4)) -eq 0 ] && [ $((TY%100)) -ne 0 ]; }; then LAST=29; fi;; esac\nif [ \"$DAY\" -gt \"$LAST\" ]; then DAY=$LAST; fi\nBASE=$(date -d \"$TY-$TM-$DAY $HH:$MI:$SS\" +%s 2>/dev/null) || { echo 0; exit 0; }\nTARGET=$((BASE + D*86400 + H*3600 + N*60))\necho \"$TARGET\"",
+        "m_variableToSaveResponse": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_epoch_text",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "timeoutSeconds": 20,
+        "useHelper": false,
+        "useShizuku": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000131,
+        "m_classType": "ShellScriptAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "childrenCollapsed": false,
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000133,
+        "m_classType": "IfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "checkCase": false,
+            "dictionaryType": -1,
+            "enableRegex": false,
+            "m_booleanValue": false,
+            "m_doubleValue": 0,
+            "m_intCompareVariable": false,
+            "m_intGreaterThan": false,
+            "m_intLessThan": false,
+            "m_intNotEqual": false,
+            "m_intValue": 0,
+            "m_stringComparisonType": 0,
+            "m_stringEqual": true,
+            "m_stringValue": "0",
+            "m_variable": {
+              "dictionary": {
+                "entries": [],
+                "isArray": false,
+                "variableType": 4,
+                "type": "Dictionary"
+              },
+              "isActionBlockWorkingVar": false,
+              "isLocalVar": false,
+              "isSecure": false,
+              "m_booleanValue": false,
+              "m_decimalValue": 0,
+              "m_intValue": 0,
+              "m_name": "v5_delay_epoch_text",
+              "m_stringValue": "",
+              "m_type": 2,
+              "supportsInput": true,
+              "supportsOutput": true
+            },
+            "disableLogging": false,
+            "m_SIGUID": 821000000000132,
+            "m_classType": "MacroDroidVariableConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "cancelPrevious": false,
+        "cancelPreviousThisMacroOnly": false,
+        "m_backgroundColor": 0,
+        "m_displayIcon": false,
+        "m_duration": 0,
+        "m_horizontalPosition": 0,
+        "m_imageName": "launcher_no_border",
+        "m_imagePackageName": "com.arlosoft.macrodroid",
+        "m_imageResourceName": "launcher_no_border",
+        "m_messageText": "延时时间不能为0，或日期计算失败，请重新设置。",
+        "m_position": 0,
+        "m_textColor": -1,
+        "m_tintIcon": false,
+        "maintainSpaces": false,
+        "textAlignment": 0,
+        "textAlignmentRelative": true,
+        "useTextOnly": true,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000134,
+        "m_classType": "ToastAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000135,
+        "m_classType": "ElseAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_expression": "{v=v5_delay_epoch_text}",
+        "m_falseLabel": "假",
+        "m_intExpression": true,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_target_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000136,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_expression": "{v=v5_delay_epoch_text}",
+        "m_falseLabel": "假",
+        "m_intExpression": true,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_saved_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000137,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "cancelPrevious": false,
+        "cancelPreviousThisMacroOnly": false,
+        "m_backgroundColor": 0,
+        "m_displayIcon": false,
+        "m_duration": 0,
+        "m_horizontalPosition": 0,
+        "m_imageName": "launcher_no_border",
+        "m_imagePackageName": "com.arlosoft.macrodroid",
+        "m_imageResourceName": "launcher_no_border",
+        "m_messageText": "延时提醒已设置：{v=v5_reminder_title}",
+        "m_position": 0,
+        "m_textColor": -1,
+        "m_tintIcon": false,
+        "maintainSpaces": false,
+        "textAlignment": 0,
+        "textAlignmentRelative": true,
+        "useTextOnly": true,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000138,
+        "m_classType": "ToastAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 821000000000139,
+        "m_classType": "EndIfAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 821000000000140,
+        "m_classType": "EndIfAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000142,
+        "m_classType": "ElseIfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "checkCase": false,
+            "dictionaryType": -1,
+            "enableRegex": false,
+            "m_booleanValue": false,
+            "m_doubleValue": 0,
+            "m_intCompareVariable": false,
+            "m_intGreaterThan": false,
+            "m_intLessThan": false,
+            "m_intNotEqual": false,
+            "m_intValue": 0,
+            "m_stringComparisonType": 0,
+            "m_stringEqual": true,
+            "m_stringValue": "due",
+            "m_variable": {
+              "dictionary": {
+                "entries": [],
+                "isArray": false,
+                "variableType": 4,
+                "type": "Dictionary"
+              },
+              "isActionBlockWorkingVar": false,
+              "isLocalVar": false,
+              "isSecure": false,
+              "m_booleanValue": false,
+              "m_decimalValue": 0,
+              "m_intValue": 0,
+              "m_name": "v5_scene_mode",
+              "m_stringValue": "",
+              "m_type": 2,
+              "supportsInput": true,
+              "supportsOutput": true
+            },
+            "disableLogging": false,
+            "m_SIGUID": 821000000000141,
+            "m_classType": "MacroDroidVariableConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "childrenCollapsed": false,
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000144,
+        "m_classType": "IfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "checkCase": false,
+            "dictionaryType": -1,
+            "enableRegex": false,
+            "m_booleanValue": true,
+            "m_doubleValue": 0,
+            "m_intCompareVariable": false,
+            "m_intGreaterThan": false,
+            "m_intLessThan": false,
+            "m_intNotEqual": false,
+            "m_intValue": 0,
+            "m_stringComparisonType": 0,
+            "m_stringEqual": true,
+            "m_stringValue": "",
+            "m_variable": {
+              "dictionary": {
+                "entries": [],
+                "isArray": false,
+                "variableType": 4,
+                "type": "Dictionary"
+              },
+              "isActionBlockWorkingVar": false,
+              "isLocalVar": false,
+              "isSecure": false,
+              "m_booleanValue": false,
+              "m_decimalValue": 0,
+              "m_intValue": 0,
+              "m_name": "v5_delay_confirmed",
+              "m_stringValue": "",
+              "m_type": 0,
+              "supportsInput": true,
+              "supportsOutput": true
+            },
+            "disableLogging": false,
+            "m_SIGUID": 821000000000143,
+            "m_classType": "MacroDroidVariableConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "blockNextAction": true,
+        "m_nonRoot": true,
+        "m_script": "#!/system/bin/sh\nM=\"{v=v5_delay_month}\"; D=\"{v=v5_delay_day}\"; H=\"{v=v5_delay_hour}\"; N=\"{v=v5_delay_minute}\"\nif [ \"$M\" -eq 0 ] && [ \"$D\" -eq 0 ] && [ \"$H\" -eq 0 ] && [ \"$N\" -eq 0 ]; then echo 0; exit 0; fi\nset -- $(date '+%Y %m %d %H %M %S')\nY=$1; MO=$2; DAY=$3; HH=$4; MI=$5; SS=$6\nTOTAL=$((Y*12 + MO - 1 + M)); TY=$((TOTAL/12)); TM=$((TOTAL%12 + 1))\ncase \"$TM\" in 1|3|5|7|8|10|12) LAST=31;; 4|6|9|11) LAST=30;; 2) LAST=28; if [ $((TY%400)) -eq 0 ] || { [ $((TY%4)) -eq 0 ] && [ $((TY%100)) -ne 0 ]; }; then LAST=29; fi;; esac\nif [ \"$DAY\" -gt \"$LAST\" ]; then DAY=$LAST; fi\nBASE=$(date -d \"$TY-$TM-$DAY $HH:$MI:$SS\" +%s 2>/dev/null) || { echo 0; exit 0; }\nTARGET=$((BASE + D*86400 + H*3600 + N*60))\necho \"$TARGET\"",
+        "m_variableToSaveResponse": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_epoch_text",
+          "m_stringValue": "",
+          "m_type": 2,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "timeoutSeconds": 20,
+        "useHelper": false,
+        "useShizuku": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000145,
+        "m_classType": "ShellScriptAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "childrenCollapsed": false,
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000147,
+        "m_classType": "IfConditionAction",
+        "m_comment": "",
+        "m_constraintList": [
+          {
+            "checkCase": false,
+            "dictionaryType": -1,
+            "enableRegex": false,
+            "m_booleanValue": false,
+            "m_doubleValue": 0,
+            "m_intCompareVariable": false,
+            "m_intGreaterThan": false,
+            "m_intLessThan": false,
+            "m_intNotEqual": false,
+            "m_intValue": 0,
+            "m_stringComparisonType": 0,
+            "m_stringEqual": true,
+            "m_stringValue": "0",
+            "m_variable": {
+              "dictionary": {
+                "entries": [],
+                "isArray": false,
+                "variableType": 4,
+                "type": "Dictionary"
+              },
+              "isActionBlockWorkingVar": false,
+              "isLocalVar": false,
+              "isSecure": false,
+              "m_booleanValue": false,
+              "m_decimalValue": 0,
+              "m_intValue": 0,
+              "m_name": "v5_delay_epoch_text",
+              "m_stringValue": "",
+              "m_type": 2,
+              "supportsInput": true,
+              "supportsOutput": true
+            },
+            "disableLogging": false,
+            "m_SIGUID": 821000000000146,
+            "m_classType": "MacroDroidVariableConstraint",
+            "m_comment": "",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_target_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000148,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_saved_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000149,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "cancelPrevious": false,
+        "cancelPreviousThisMacroOnly": false,
+        "m_backgroundColor": 0,
+        "m_displayIcon": false,
+        "m_duration": 0,
+        "m_horizontalPosition": 0,
+        "m_imageName": "launcher_no_border",
+        "m_imagePackageName": "com.arlosoft.macrodroid",
+        "m_imageResourceName": "launcher_no_border",
+        "m_messageText": "未设置有效的下一次延时提醒。",
+        "m_position": 0,
+        "m_textColor": -1,
+        "m_tintIcon": false,
+        "maintainSpaces": false,
+        "textAlignment": 0,
+        "textAlignmentRelative": true,
+        "useTextOnly": true,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000150,
+        "m_classType": "ToastAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000151,
+        "m_classType": "ElseAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_expression": "{v=v5_delay_epoch_text}",
+        "m_falseLabel": "假",
+        "m_intExpression": true,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_target_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000152,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_expression": "{v=v5_delay_epoch_text}",
+        "m_falseLabel": "假",
+        "m_intExpression": true,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_saved_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000153,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "cancelPrevious": false,
+        "cancelPreviousThisMacroOnly": false,
+        "m_backgroundColor": 0,
+        "m_displayIcon": false,
+        "m_duration": 0,
+        "m_horizontalPosition": 0,
+        "m_imageName": "launcher_no_border",
+        "m_imagePackageName": "com.arlosoft.macrodroid",
+        "m_imageResourceName": "launcher_no_border",
+        "m_messageText": "已重新安排提醒：{v=v5_reminder_title}",
+        "m_position": 0,
+        "m_textColor": -1,
+        "m_tintIcon": false,
+        "maintainSpaces": false,
+        "textAlignment": 0,
+        "textAlignmentRelative": true,
+        "useTextOnly": true,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000154,
+        "m_classType": "ToastAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 821000000000155,
+        "m_classType": "EndIfAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontLogIfConditionIsFalse": false,
+        "disableLogging": false,
+        "m_SIGUID": 821000000000156,
+        "m_classType": "ElseAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_target_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000157,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "booleanDictionaryKeys": {
+          "keys": []
+        },
+        "dictionaryKeys": [],
+        "dictionaryOrArrayType": -1,
+        "existingManualKeyType": 0,
+        "m_booleanInvert": false,
+        "m_darkMode": -1,
+        "m_doubleRandomMax": 0,
+        "m_doubleRandomMin": 0,
+        "m_falseLabel": "假",
+        "m_intExpression": false,
+        "m_intRandom": false,
+        "m_intRandomMax": 0,
+        "m_intRandomMin": 0,
+        "m_intValueDecrement": false,
+        "m_intValueIncrement": false,
+        "m_newBooleanValue": false,
+        "m_newDoubleValue": 0,
+        "m_newIntValue": 0,
+        "m_trueLabel": "真",
+        "m_userPrompt": false,
+        "m_userPromptEmptyAtStart": false,
+        "m_userPromptPassword": false,
+        "m_userPromptPasswordToggle": false,
+        "m_userPromptShowCancel": true,
+        "m_userPromptStopAfterCancel": true,
+        "m_variable": {
+          "dictionary": {
+            "entries": [],
+            "isArray": false,
+            "variableType": 4,
+            "type": "Dictionary"
+          },
+          "isActionBlockWorkingVar": false,
+          "isLocalVar": false,
+          "isSecure": false,
+          "m_booleanValue": false,
+          "m_decimalValue": 0,
+          "m_intValue": 0,
+          "m_name": "v5_delay_saved_epoch",
+          "m_stringValue": "",
+          "m_type": 1,
+          "supportsInput": true,
+          "supportsOutput": true
+        },
+        "disableLogging": false,
+        "m_SIGUID": 821000000000158,
+        "m_classType": "SetVariableAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 821000000000159,
+        "m_classType": "EndIfAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 821000000000160,
+        "m_classType": "EndIfAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 821000000000161,
+        "m_classType": "EndIfAction",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      }
+    ],
+    "m_category": "未分类",
+    "m_completed": true,
+    "m_constraintList": [],
+    "m_description": "日历通知显示延时选择面板；到期后再次显示同风格全屏提醒并朗读原始内容；场景非阻塞，确认可重新延时，取消结束。V5变量独立于V4。",
+    "m_descriptionOpen": false,
+    "m_enabled": true,
+    "m_excludeLog": false,
+    "m_headingColor": -855310,
+    "m_isOrCondition": false,
+    "m_name": "日历增强提醒 - 自定义延时主面板 V5.1",
+    "m_triggerList": [
+      {
+        "enableRegex": false,
+        "ignoreCase": true,
+        "m_applicationNameList": [
+          "日历"
+        ],
+        "m_exactMatch": false,
+        "m_excludeApps": false,
+        "m_excludes": false,
+        "m_ignoreOngoing": false,
+        "m_option": 0,
+        "m_packageNameList": [
+          "com.android.calendar"
+        ],
+        "m_soundOption": 0,
+        "m_supressMultiples": true,
+        "m_textContent": "",
+        "matchOptionMessage": 0,
+        "matchOptionTitle": 0,
+        "separateTitleAndMessage": false,
+        "disableLogging": false,
+        "m_SIGUID": 112233445566771,
+        "m_classType": "NotificationTrigger",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "dontUseAlarm": false,
+        "timestamp": 0,
+        "useMilliseconds": false,
+        "varName": "v5_delay_target_epoch",
+        "disableLogging": false,
+        "m_SIGUID": 112233445566772,
+        "m_classType": "SystemTimeTrigger",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 112233445566773,
+        "m_classType": "BootTrigger",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      },
+      {
+        "identifier": "延时提醒面板",
+        "isShown": false,
+        "disableLogging": false,
+        "m_SIGUID": 112233445566774,
+        "m_classType": "CustomSceneTrigger",
+        "m_comment": "",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      }
+    ]
+  },
+  "macroExportVersion": 1
+}
